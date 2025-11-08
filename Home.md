@@ -1,22 +1,4 @@
-<!DOCTYPE html>
-<html lang="ru"><head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="vsp210 with Dark.Tehno">
-    <meta name="description" content="Dark-Lang - Язык программирования Dark">
-    <title>Документация по языку Dark</title>
-    <link rel="stylesheet" href="https://vsp210.ru/static/css/main.css">
-    <link rel="stylesheet" href="https://vsp210.ru/static/css/portfolio/darklang.css">
-    <style>
-        body.sidebar-collapsed #content {
-            margin-left: 0;
-        }
-    </style>
-</head>
-<body>
-
-<button id="sidebar-toggle" title="Скрыть навигацию">«</button>
-
+<img src="https://vsp210.ru/static/img/image-not_bg.png" alt="Логотип Dark" class="intro-logo">
 <nav id="sidebar">
     <h2>Навигация</h2>
     <ul>
@@ -71,12 +53,10 @@
 
 <main id="content">
     <section id="intro">
-        <img src="https://vsp210.ru/static/img/image-not_bg.png" alt="Логотип Dark" class="intro-logo">
         <h1>Язык программирования Dark</h1>
         <p>Добро пожаловать в официальную документацию по языку программирования <strong>Dark</strong>.</p>
         <p>Dark — это современный, динамический язык программирования, созданный для простоты и эффективности. Его синтаксис интуитивно понятен, что делает его отличным выбором как для начинающих, так и для опытных разработчиков. Эта документация поможет вам изучить основы языка, его синтаксис и стандартную библиотеку, чтобы вы могли начать создавать свои собственные программы.</p>
         <p>Для удобной разработки на языке Dark рекомендуется использовать официальное <a href="https://marketplace.visualstudio.com/items?itemName=vsp210.dark-lang" target="_blank">расширение для Visual Studio Code</a>, которое предоставляет подсветку синтаксиса, автодополнение и другие полезные функции.</p>
-        <a href="https://vsp210.ru/media/static_files_uploads/Dark-Lang-setup-v0.3.7-p1.exe">Скачать установщик Dark-0.3.7-p1</a>
         <br><br>
         <a href="https://github.com/Dark-Tehno/Dark-Lang-Source-Code/">Исходный код</a>
     </section>
